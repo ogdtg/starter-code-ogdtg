@@ -24,9 +24,9 @@ Informationen zu Pegel- und Abflussmessungen von Oberflächengewässern im Kanto
 ## Metadata
 
 - **Issued**                   : 
-- **Modified**                 : 2026-11-06 19:00:16
+- **Modified**                 : 2026-12-02 19:00:26
 - **Rights**                   : CC By 4.0
-- **Keywords**                 : geodaten, hydrometrie, messung, hydrologie, gewasser, messstellennetz
+- **Keywords**                 : geodaten, hydrometrie, hydrologie, gewasser, messstellennetz, messung
 
 ## Load Packages
 

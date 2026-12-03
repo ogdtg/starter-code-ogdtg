@@ -24,9 +24,9 @@ Informationen von Meteorologie Messstellen im Kanton Thurgau.
 ## Metadata
 
 - **Issued**                   : 
-- **Modified**                 : 2026-11-06 19:00:17
+- **Modified**                 : 2026-12-02 19:00:27
 - **Rights**                   : CC By 4.0
-- **Keywords**                 : geodaten, hydrologie, gewasser, messung, messstellennetz, hydrometrie
+- **Keywords**                 : geodaten, hydrologie, hydrometrie, messstellennetz, messung, gewasser
 
 ## Load Packages
 

@@ -24,9 +24,9 @@ Der Datensatz stellt die Standorte der Stationen des Basismessnetzes der Abteilu
 ## Metadata
 
 - **Issued**                   : 
-- **Modified**                 : 2026-10-21 18:00:17
+- **Modified**                 : 2026-12-02 19:00:18
 - **Rights**                   : CC By 4.0
-- **Keywords**                 : geodaten, gewasser, hydrologie, messung, messstellennetz
+- **Keywords**                 : geodaten, gewasser, messstellennetz, messung, hydrologie
 
 ## Load Packages
 
