@@ -19,12 +19,12 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## Description
 
-<p>Entwicklung der Bildungsabschlüsse an Mittelschulen und Berufsmaturitätsschulen im Kanton Thurgau nach Mittelschultyp seit dem Kalenderjahr 2007. Die Daten sind differenziert nach Jahr und Abschlusstyp. Ausgewiesen werden die Anzahl Abschlüsse an Mittelschulen im Kanton Thurgau. Die Daten werden im Rahmen der Statistik der Bildungsabschlüsse für das Bundesamtes für Statistik erhoben. Es handelt sich um eine Vollerhebung. Die Daten werden Jährlich im Januar/Februar erhoben.</p>
+<p>Entwicklung der Bildungsabschlüsse an Mittelschulen und Berufsmaturitätsschulen im Kanton Thurgau nach Mittelschultyp seit dem Kalenderjahr 2007. Die Daten sind differenziert nach Jahr und Abschlusstyp. Ausgewiesen werden die Anzahl Abschlüsse an Mittelschulen im Kanton Thurgau. Die Daten werden im Rahmen der Statistik der Bildungsabschlüsse für das Bundesamtes für Statistik erhoben. Es handelt sich um eine Vollerhebung. Die Daten werden jährlich im Januar/Februar erhoben.</p>
 
 ## Metadata
 
 - **Issued**                   : 
-- **Modified**                 : 2026-12-03 12:01:03
+- **Modified**                 : 2026-12-04 12:01:15
 - **Rights**                   : CC0 1.0
 - **Keywords**                 : ausbildung, Bildung, gymnasien, lernende, matura, mittelschule, berufsmaturitaet, gsdek
 
