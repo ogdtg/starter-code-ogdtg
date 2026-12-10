@@ -24,7 +24,7 @@ knitr::opts_chunk$set(echo = TRUE)
 ## Metadata
 
 - **Issued**                   : 2022-09-29
-- **Modified**                 : 2026-12-08 23:03:07
+- **Modified**                 : 2026-12-09 23:02:30
 - **Rights**                   : CC0 1.0
 - **Keywords**                 : Volksschule, Bildungsstatistik, Schüler, Schülerin, Kindergarten, Primarschule, Sekundarschule, öffentlich, Nationalität, Lernende, Schulgemeinde
 
