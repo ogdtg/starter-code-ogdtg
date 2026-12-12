@@ -24,9 +24,9 @@ Standorte aller Sportanlagen im Kanton Thurgau
 ## Metadata
 
 - **Issued**                   : 
-- **Modified**                 : 2026-07-28 05:05:40
+- **Modified**                 : 2026-12-11 19:00:17
 - **Rights**                   : CC By 4.0
-- **Keywords**                 : geodaten, sport, raumplanung, sportanlage, infrastruktur, freizeit, erholung
+- **Keywords**                 : geodaten, sportanlage, erholung, freizeit, infrastruktur, raumplanung, sport
 
 ## Load Packages
 

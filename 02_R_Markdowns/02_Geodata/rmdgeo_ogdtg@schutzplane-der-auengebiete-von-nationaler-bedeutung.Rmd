@@ -26,7 +26,7 @@ Kantonale Schutzpläne zum Schutz und Unterhalt der Auengebiete von nationaler B
 - **Issued**                   : 
 - **Modified**                 : 2011-05-19 00:00:00
 - **Rights**                   : CC By 4.0
-- **Keywords**                 : geodaten, schutzgebiet, wald, waldschutzgebiet
+- **Keywords**                 : geodaten, wald, waldschutzgebiet, schutzgebiet
 
 ## Load Packages
 
