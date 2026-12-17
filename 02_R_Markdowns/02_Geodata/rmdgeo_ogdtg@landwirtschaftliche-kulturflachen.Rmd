@@ -24,9 +24,9 @@ Die landwirtschaftlichen Kulturflächen beinhalten die provisorischen Nutzungsfl
 ## Metadata
 
 - **Issued**                   : 
-- **Modified**                 : 2026-12-07 19:00:24
+- **Modified**                 : 2026-12-16 19:00:24
 - **Rights**                   : CC By 4.0
-- **Keywords**                 : geodaten, landwirtschaftliche-bewirtschaftung, landwirtschaft, landschaftspflege, landwirtschaftliches-unternehmen, agrarmanagement, umweltsubvention, landwirtschaftliche-nutzung
+- **Keywords**                 : geodaten, landwirtschaftliche-bewirtschaftung, landschaftspflege, landwirtschaft, agrarmanagement, umweltsubvention, landwirtschaftliches-unternehmen, landwirtschaftliche-nutzung
 
 ## Load Packages
 
