@@ -24,9 +24,9 @@ Im Rahmen des BAFU-Projektes Silvaprotect ausgeschiedene Schutzwälder. Der Schu
 ## Metadata
 
 - **Issued**                   : 
-- **Modified**                 : 2026-07-28 05:05:50
+- **Modified**                 : 2026-12-21 19:00:28
 - **Rights**                   : CC By 4.0
-- **Keywords**                 : geodaten, waldschutzgebiet, waldschutz, fauna, flora, wald, naturgefahr, forstwirtschaft, naturgefahr, forstwirtschaft
+- **Keywords**                 : geodaten, waldschutzgebiet, waldschutz, fauna, flora, wald, forstwirtschaft, naturgefahr, forstwirtschaft, naturgefahr
 
 ## Load Packages
 
