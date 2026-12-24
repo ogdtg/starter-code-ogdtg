@@ -24,7 +24,7 @@ Vektordaten der Amtlichen Vermessung (AV) des Kantons Thurgau
 ## Metadata
 
 - **Issued**                   : 
-- **Modified**                 : 2026-07-31 18:00:17
+- **Modified**                 : 2023-05-13 18:00:15
 - **Rights**                   : CC By 4.0
 - **Keywords**                 : geodaten, hochspannungsleitung, rohrleitung, energie, gebaude, bauwesen-und-gebaute-umwelt, gebaude, verwaltungsgrenze, hohe, hohe, ortsbestimmung, bodennutzung, bodennutzung, grundbuch, kataster
 
@@ -77,7 +77,7 @@ head(geo_data)
 ```{r}
 
 # Look at the dataset and its structure
-summary(geo_data)
+summary(data)
 
 ```
 
